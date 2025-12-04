@@ -44,3 +44,6 @@ def test_final_two_strikes():
 
 def test_final_three_strikes():
     assert kata_bowling.score("32 XXX") == (3+2) + (10+10+10)
+
+def test_zeros():
+    assert kata_bowling.score("-4 70") == (0+4) + (7+0)

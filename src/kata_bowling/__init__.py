@@ -22,6 +22,8 @@ def score(input_str: str) -> int:
                 if not is_last_frame:
                     throw_mults[throw_index+1] += 1
                     throw_mults[throw_index+2] += 1
+            elif char == "-":
+                n_pins = 0
             else:
                 n_pins = int(char)
             throws.append(n_pins)
